@@ -1,0 +1,79 @@
+@charset "UTF-8";
+body {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+#hero {
+  /* 1. La ruta de la imagen (puedes usar este link de ejemplo) */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url(images/mecanica\ moto.jpg);
+  /* 2. Hace que la imagen cubra todo el espacio sin deformarse */
+  background-size: cover;
+  /* 3. Centra la imagen para que lo más importante se vea siempre */
+  background-position: center;
+  /* 4. Evita que la imagen se repita como un mosaico */
+  background-repeat: no-repeat;
+  /* Extra: Necesitas altura para que la imagen se vea */
+  min-height: 80vh;
+  /* Flexbox para centrar el texto sobre la imagen */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white; /* Cambiamos el texto a blanco para que resalte */
+}
+
+#titulo_principal {
+  font-size: 2.5rem; /* Un título más grande y dominante */
+  margin-bottom: 20px;
+}
+
+#descripcion_principal {
+  max-width: 600px; /* Evita que el texto sea una línea infinita y sea difícil de leer */
+  margin-bottom: 30px;
+  line-height: 1.6; /* Más espacio entre líneas de texto */
+}
+
+#agendar {
+  background-color: #F54927;
+  color: black;
+  border-radius: 50px;
+  padding: 10px 20px;
+}
+
+#features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px 20px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-10px); /* Efecto de levitación al pasar el mouse */
+}
+
+footer {
+  background-color: #333; /* Un gris muy oscuro casi negro */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+footer .socials {
+  margin-top: 15px;
+  font-weight: bold;
+}
+footer .socials span {
+  cursor: pointer;
+}
+footer .socials span:hover {
+  color: #F54927; /* El naranja que usaste en tu botón */
+}
+
+/*# sourceMappingURL=style.css.map */
